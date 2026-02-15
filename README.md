@@ -1,7 +1,38 @@
 # lit_metrics - 文献计量学研究工具集
 
 ## 简介
-`lit_metrics` 是一个用于文献计量学研究的综合工具集，旨在通过一系列自动化工具（Skills）简化从文献检索、去重、筛选到分析可视化的全流程。本项目基于 Claude Code Skills 标准开发，支持使用 AI Agent 协同完成工作。同时采用“项目为中心 (Project-Centric)”的架构，确保每个研究项目的独立性和可移植性。
+`lit_metrics` 是一个专业的文献计量学分析工具，提供从文献检索、去重、筛选到分析可视化的全流程支持。
+
+**核心特性**:
+- 📁 **文件夹模式项目管理**: 选择任意文件夹作为项目
+- 🎯 **工作流驱动**: import → dedup → screen → analyze
+- 🤖 **AI 辅助筛选**: 支持 LLM 智能筛选文献
+- 📊 **可视化分析**: 多维度文献计量分析
+- 💻 **桌面 UI**: 基于 Streamlit 的图形界面
+
+## 新版本 v0.1.0-alpha (2026-02-15)
+
+### ✅ 已完成功能 (75%)
+
+**M1: 架构重构** (100%)
+- ✅ 现代化 Python 包结构
+- ✅ 全局配置管理 (`~/.lit_metrics/config.toml`)
+- ✅ 项目管理（文件夹模式）
+- ✅ LLM 集成（多提供商、缓存）
+- ✅ 日志系统
+
+**M2: 客户端 UI** (100%)
+- ✅ Streamlit 应用框架
+- ✅ Home 页面（打开/创建项目）
+- ✅ 侧边栏动态导航
+- ✅ 数据导入功能
+- ✅ 工作流阶段管理
+
+**M3: 核心功能** (25%)
+- ✅ 数据导入页面
+- 🚧 去重功能（UI 完成，业务逻辑待实现）
+- 🚧 筛选功能（UI 完成，业务逻辑待实现）
+- 🚧 分析功能（UI 完成，业务逻辑待实现）
 
 ## 核心功能 (Available Skills)
 
@@ -23,39 +54,110 @@
 
 ```text
 lit_metrics/
-├── projects/                  # [用户产生] 存放具体的研究项目
-│   └── [Project_Name]/        # 每个项目独立文件夹
-│       ├── research_context.yaml
-│       ├── data/              # 项目数据资产 (raw, deduped, screened)
-│       └── outputs/           # 项目产出 (reports, figures)
-├── skills/                    # [核心逻辑] 工具集代码库
+├── src/lit_metrics/           # 源代码
+│   ├── core/                  # 核心功能
+│   │   ├── global_config.py   # 全局配置
+│   │   ├── project.py         # 项目管理
+│   │   └── llm/              # LLM 集成
+│   └── ui/                    # Streamlit UI
+│       └── app.py            # 主应用
+├── skills/                    # 原有工具（保留）
 │   ├── bib-deduplicator/
 │   ├── bibliometric-analysis/
-│   ├── screen-bib/
-│   ├── tools/                 # 通用工具库 (LLM Manager, Logger等)
-│   ├── config.json            # 全局配置文件
-│   ├── generate_skill_index.py # 技能索引生成脚本
-│   └── SKILLS.md              # 详细技能说明文档
-└── README.md                  # 项目说明文档
+│   └── screen-bib/
+├── tests/                     # 测试
+├── docs/                      # 文档
+├── pyproject.toml             # 打包配置
+└── lit.bat                    # 启动脚本
 ```
 
-## 快速开始 (Quick Start)
+## 项目结构（文件夹模式）
 
-### 1. 环境配置
+```
+my_research/
+├── lit_project.toml           # 项目配置
+├── data/
+│   ├── raw/                  # 原始数据
+│   ├── intermediate/         # 去重后
+│   └── processed/            # 筛选后
+└── reports/                  # 分析报告
+```
 
-本项目依赖 Python 3.x 环境。建议使用虚拟环境：
+## 快速开始
 
-```powershell
-# 创建虚拟环境
-python -m venv venv
+### 安装
 
-# 激活虚拟环境 (Windows)
-.\venv\Scripts\activate
+```bash
+cd d:\Codes\lit_metrics
 
-# 安装依赖
-# 如果 skills 目录下有 requirements.txt
-pip install -r skills/requirements.txt
-# 或者根据具体模块安装依赖
+# 安装核心功能
+pip install -e .
+
+# 安装 UI 依赖
+pip install streamlit streamlit-aggrid streamlit-agraph
+```
+
+### 启动应用
+
+**方式 1: 命令行**
+```bash
+streamlit run src/lit_metrics/ui/app.py
+```
+
+**方式 2: 启动脚本**
+- Windows: 双击 `start_ui.bat`
+- Linux/Mac: 运行 `bash start_ui.sh`
+
+访问: http://localhost:8501
+
+### 创建项目（UI 方式）
+
+1. 启动应用后，在首页点击 **"✨ 创建项目"** 标签
+
+2. 填写项目信息：
+   - **项目文件夹路径** (必填): 例如 `C:/Projects/my_research`
+   - **项目描述** (可选): 例如 "护理工程领域的文献计量分析"
+   - **研究主题** (可选): 例如 "护理工程"
+   - **研究目标** (可选): 例如 "分析护理工程领域的文献发展趋势"
+
+3. 点击 **"✨ 创建项目"** 按钮
+
+4. 系统会自动：
+   - 创建项目文件夹
+   - 初始化目录结构 (`data/raw`, `data/intermediate`, `data/processed`, `reports`)
+   - 创建 `lit_project.toml` 配置文件
+
+5. 创建成功后，会显示庆祝动画并自动进入项目界面
+
+### 打开现有项目
+
+**方式 1: 通过路径**
+- 在 **"📂 打开项目"** 标签中输入项目路径
+- 点击 **"📂 打开项目"** 按钮
+
+**方式 2: 从最近打开列表**
+- 在 **"📋 最近项目"** 标签中选择项目
+- 点击对应的 **"打开"** 按钮
+
+**方式 3: 侧边栏切换**
+- 如果已有项目打开，点击侧边栏的 **"📁 切换项目"** 按钮
+
+### Python API
+
+```python
+from lit_metrics.core import Project
+
+# 创建项目
+project = Project.create(
+    folder_path="./my_research",
+    description="文献计量分析"
+)
+
+# 工作流管理
+project.set_stage("dedup")
+
+# 数据文件
+files = project.list_files("raw")
 ```
 
 ### 2. 配置 API Key
@@ -105,9 +207,23 @@ python skills/screen-bib/main.py --input projects/my_study/data/deduped/refs.bib
 python skills/bibliometric-analysis/main.py --data projects/my_study/data/deduped/refs.bib
 ```
 
-## 更多文档
-详细的技能使用说明和科研工作流 SOP 请参考 [skills/SKILLS.md](skills/SKILLS.md)。
-所有的使用参考，均可以深入浏览各个工具目录下的 `SKILL.md` 说明文档。
+## 文档
+
+### 用户文档
+- 🚀 [快速入门](docs/QUICKSTART.md) - 5 分钟上手指南
+- 📖 [使用指南](docs/PROJECT_USAGE.md) - 详细使用说明
+- 🎨 [UI 指南](docs/UI_GUIDE.md) - 界面功能说明
+- 🔧 [故障排除](docs/TROUBLESHOOTING.md) - 常见问题解决
+
+### 开发文档
+- 📊 [测试报告](docs/TEST_REPORT.md) - 单元测试和覆盖率报告
+- 📝 [完成报告](docs/COMPLETION_REPORT.md) - Phase 1 完成报告
+- 📋 [实现总结](docs/IMPLEMENTATION_SUMMARY.md) - 完整实现总结
+- 📐 [开发计划](docs/plans/PHASE1_FOUNDATION.md) - 详细的实现计划
+
+## 开发计划
+
+详见: [docs/plans/PHASE1_FOUNDATION.md](docs/plans/PHASE1_FOUNDATION.md)
 
 ## 许可证
 本项目采用 [MIT License](LICENSE) 开源协议。

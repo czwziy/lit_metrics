@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(cd /d d:Codeslit_metrics)",
+      "Bash(tree:*)",
+      "Bash(python tests/test_project.py:*)",
+      "Bash(set PYTHONPATH=%cd%src)",
+      "Bash(%PYTHONPATH%)",
+      "Bash(PYTHONPATH=\"$PWD/src:$PYTHONPATH\" python:*)",
+      "Bash(python -c:*)",
+      "Bash(PYTHONPATH=src python:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(pip install:*)",
+      "Bash(python test_project_create.py:*)",
+      "Bash(python:*)"
+    ]
+  }
+}

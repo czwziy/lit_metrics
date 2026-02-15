@@ -1,0 +1,2 @@
+[console_scripts]
+lit-metrics = lit_metrics.ui.app:main

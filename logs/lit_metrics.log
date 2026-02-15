@@ -1,0 +1,419 @@
+2026-02-16 00:03:27,460 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:03:27,474 - DeduplicatorEngine - ERROR - [engine.py:81] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_load_bibtex_file0\test.bib: 加载失败 - 'dict' object has no attribute 'key'
+2026-02-16 00:03:27,540 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 2 个文件...
+2026-02-16 00:03:27,555 - DeduplicatorEngine - ERROR - [engine.py:81] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_load_multiple_files0\test1.bib: 加载失败 - 'dict' object has no attribute 'key'
+2026-02-16 00:03:27,603 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:03:27,619 - DeduplicatorEngine - ERROR - [engine.py:81] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_dedup_by_doi0\test.bib: 加载失败 - 'dict' object has no attribute 'key'
+2026-02-16 00:03:27,654 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:03:27,665 - DeduplicatorEngine - ERROR - [engine.py:81] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_dedup_by_title0\test.bib: 加载失败 - 'dict' object has no attribute 'key'
+2026-02-16 00:03:27,697 - DeduplicatorEngine - INFO - [engine.py:170] - 开始去重...
+2026-02-16 00:03:27,701 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:03:27,711 - DeduplicatorEngine - ERROR - [engine.py:81] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_save_result0\test.bib: 加载失败 - 'dict' object has no attribute 'key'
+2026-02-16 00:03:27,745 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:03:27,756 - DeduplicatorEngine - ERROR - [engine.py:81] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_get_report0\test.bib: 加载失败 - 'dict' object has no attribute 'key'
+2026-02-16 00:03:27,792 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:03:27,803 - DeduplicatorEngine - ERROR - [engine.py:81] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_deduplicate_files_conveni0\test.bib: 加载失败 - 'dict' object has no attribute 'key'
+2026-02-16 00:03:27,966 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_load_bibtex0\test.bib
+2026-02-16 00:03:28,008 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_screen_batch0\test.bib
+2026-02-16 00:03:28,052 - DeduplicatorEngine - ERROR - [engine.py:226] - 解析 LLM 响应失败: Expecting value: line 1 column 1 (char 0)
+2026-02-16 00:03:28,060 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_export_results_csv0\test.bib
+2026-02-16 00:03:28,097 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_export_results_excel0\test.bib
+2026-02-16 00:03:28,132 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_screen_papers_convenience0\test.bib
+2026-02-16 00:03:28,174 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_load_csv0\test.csv
+2026-02-16 00:03:28,190 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:03:28,196 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_load_bibtex1\test.bib
+2026-02-16 00:03:28,232 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_get_basic_stats0\test.csv
+2026-02-16 00:03:28,233 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 3 条记录
+2026-02-16 00:03:28,246 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_get_year_distribution0\test.csv
+2026-02-16 00:03:28,247 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:03:28,254 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_get_type_distribution0\test.csv
+2026-02-16 00:03:28,255 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:03:28,260 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_get_top_items0\test.csv
+2026-02-16 00:03:28,261 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:03:28,277 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_get_top_items_invalid_col0\test.csv
+2026-02-16 00:03:28,278 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:03:28,284 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_filter_by_decision0\test.csv
+2026-02-16 00:03:28,286 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:03:28,293 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_filter_by_decision_no_col0\test.csv
+2026-02-16 00:03:28,294 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:03:28,299 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_analyze_file_csv0\test.csv
+2026-02-16 00:03:28,301 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:03:28,307 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-152\test_analyze_file_bibtex0\test.bib
+2026-02-16 00:04:29,346 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:04:29,360 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_load_bibtex_file0\test.bib: 2 条文献
+2026-02-16 00:04:29,360 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:04:29,366 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 2 个文件...
+2026-02-16 00:04:29,375 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_load_multiple_files0\test1.bib: 1 条文献
+2026-02-16 00:04:29,383 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_load_multiple_files0\test2.bib: 1 条文献
+2026-02-16 00:04:29,384 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:04:29,389 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:04:29,402 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_dedup_by_doi0\test.bib: 3 条文献
+2026-02-16 00:04:29,403 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:04:29,403 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:04:29,403 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 2
+2026-02-16 00:04:29,408 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:04:29,420 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_dedup_by_title0\test.bib: 3 条文献
+2026-02-16 00:04:29,420 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:04:29,420 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:04:29,420 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 3
+2026-02-16 00:04:29,423 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:04:29,429 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:04:29,437 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_save_result0\test.bib: 1 条文献
+2026-02-16 00:04:29,437 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 1 条文献
+2026-02-16 00:04:29,437 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:04:29,438 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 1 → 1
+2026-02-16 00:04:29,492 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:04:29,503 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_get_report0\test.bib: 2 条文献
+2026-02-16 00:04:29,503 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:04:29,503 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:04:29,504 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:04:29,509 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:04:29,521 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_deduplicate_files_conveni0\test.bib: 2 条文献
+2026-02-16 00:04:29,521 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:04:29,521 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:04:29,522 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:04:29,831 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_load_bibtex0\test.bib
+2026-02-16 00:04:29,846 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:04:29,853 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_screen_batch0\test.bib
+2026-02-16 00:04:29,866 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:04:29,867 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:04:29,867 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 2 条结果
+2026-02-16 00:04:29,881 - DeduplicatorEngine - ERROR - [engine.py:243] - 解析 LLM 响应失败: Expecting value: line 1 column 1 (char 0)
+2026-02-16 00:04:29,890 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_export_results_csv0\test.bib
+2026-02-16 00:04:29,900 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:04:29,919 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_export_results_csv0\output.csv
+2026-02-16 00:04:29,926 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_export_results_excel0\test.bib
+2026-02-16 00:04:29,936 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:04:30,036 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_export_results_excel0\output.xlsx
+2026-02-16 00:04:30,042 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_screen_papers_convenience0\test.bib
+2026-02-16 00:04:30,054 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:04:30,054 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:04:30,054 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 0 条结果
+2026-02-16 00:04:30,056 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_screen_papers_convenience0\output.csv
+2026-02-16 00:04:30,064 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_load_csv0\test.csv
+2026-02-16 00:04:30,069 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:04:30,075 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_load_bibtex1\test.bib
+2026-02-16 00:04:30,089 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:04:30,094 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_get_basic_stats0\test.csv
+2026-02-16 00:04:30,096 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 3 条记录
+2026-02-16 00:04:30,109 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_get_year_distribution0\test.csv
+2026-02-16 00:04:30,110 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:04:30,116 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_get_type_distribution0\test.csv
+2026-02-16 00:04:30,117 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:04:30,123 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_get_top_items0\test.csv
+2026-02-16 00:04:30,124 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:04:30,140 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_get_top_items_invalid_col0\test.csv
+2026-02-16 00:04:30,141 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:04:30,147 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_filter_by_decision0\test.csv
+2026-02-16 00:04:30,148 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:04:30,155 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_filter_by_decision_no_col0\test.csv
+2026-02-16 00:04:30,156 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:04:30,162 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_analyze_file_csv0\test.csv
+2026-02-16 00:04:30,163 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:04:30,170 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-153\test_analyze_file_bibtex0\test.bib
+2026-02-16 00:04:30,184 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:05:06,204 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:05:06,217 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_load_bibtex_file0\test.bib: 2 条文献
+2026-02-16 00:05:06,219 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:05:06,224 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 2 个文件...
+2026-02-16 00:05:06,233 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_load_multiple_files0\test1.bib: 1 条文献
+2026-02-16 00:05:06,242 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_load_multiple_files0\test2.bib: 1 条文献
+2026-02-16 00:05:06,242 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:05:06,246 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:05:06,406 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_dedup_by_doi0\test.bib: 3 条文献
+2026-02-16 00:05:06,407 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:05:06,407 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:05:06,408 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 2
+2026-02-16 00:05:06,413 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:05:06,425 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_dedup_by_title0\test.bib: 3 条文献
+2026-02-16 00:05:06,426 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:05:06,426 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:05:06,426 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 3
+2026-02-16 00:05:06,430 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:05:06,434 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:05:06,443 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_save_result0\test.bib: 1 条文献
+2026-02-16 00:05:06,444 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 1 条文献
+2026-02-16 00:05:06,444 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:05:06,444 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 1 → 1
+2026-02-16 00:05:06,499 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:05:06,510 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_get_report0\test.bib: 2 条文献
+2026-02-16 00:05:06,511 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:05:06,511 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:05:06,511 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:05:06,516 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:05:06,527 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_deduplicate_files_conveni0\test.bib: 2 条文献
+2026-02-16 00:05:06,527 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:05:06,528 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:05:06,528 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:05:06,656 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_load_bibtex0\test.bib
+2026-02-16 00:05:06,669 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:05:06,675 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_screen_batch0\test.bib
+2026-02-16 00:05:06,686 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:05:06,687 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:05:06,688 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 2 条结果
+2026-02-16 00:05:06,700 - DeduplicatorEngine - ERROR - [engine.py:243] - 解析 LLM 响应失败: Expecting value: line 1 column 1 (char 0)
+2026-02-16 00:05:06,707 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_export_results_csv0\test.bib
+2026-02-16 00:05:06,717 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:05:06,733 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_export_results_csv0\output.csv
+2026-02-16 00:05:06,738 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_export_results_excel0\test.bib
+2026-02-16 00:05:06,747 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:05:06,821 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_export_results_excel0\output.xlsx
+2026-02-16 00:05:06,829 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_screen_papers_convenience0\test.bib
+2026-02-16 00:05:06,840 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:05:06,840 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:05:06,841 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 0 条结果
+2026-02-16 00:05:06,844 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_screen_papers_convenience0\output.csv
+2026-02-16 00:05:06,851 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_load_csv0\test.csv
+2026-02-16 00:05:06,857 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:05:06,863 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_load_bibtex1\test.bib
+2026-02-16 00:05:06,877 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:05:06,883 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_get_basic_stats0\test.csv
+2026-02-16 00:05:06,885 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 3 条记录
+2026-02-16 00:05:06,898 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_get_year_distribution0\test.csv
+2026-02-16 00:05:06,899 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:05:06,905 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_get_type_distribution0\test.csv
+2026-02-16 00:05:06,907 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:05:06,912 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_get_top_items0\test.csv
+2026-02-16 00:05:06,914 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:05:06,919 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_get_top_items_invalid_col0\test.csv
+2026-02-16 00:05:06,921 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:05:06,926 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_filter_by_decision0\test.csv
+2026-02-16 00:05:06,928 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:05:06,935 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_filter_by_decision_no_col0\test.csv
+2026-02-16 00:05:06,937 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:05:06,942 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_analyze_file_csv0\test.csv
+2026-02-16 00:05:06,945 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:05:06,952 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-154\test_analyze_file_bibtex0\test.bib
+2026-02-16 00:05:06,965 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:05:29,006 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:05:29,017 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-155\test_save_result0\test.bib: 1 条文献
+2026-02-16 00:05:29,018 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 1 条文献
+2026-02-16 00:05:29,019 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:05:29,019 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 1 → 1
+2026-02-16 00:06:16,024 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:06:16,037 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_load_bibtex_file0\test.bib: 2 条文献
+2026-02-16 00:06:16,037 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:06:16,042 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 2 个文件...
+2026-02-16 00:06:16,051 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_load_multiple_files0\test1.bib: 1 条文献
+2026-02-16 00:06:16,059 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_load_multiple_files0\test2.bib: 1 条文献
+2026-02-16 00:06:16,059 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:06:16,064 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:06:16,077 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_dedup_by_doi0\test.bib: 3 条文献
+2026-02-16 00:06:16,077 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:06:16,078 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:06:16,078 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 2
+2026-02-16 00:06:16,083 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:06:16,094 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_dedup_by_title0\test.bib: 3 条文献
+2026-02-16 00:06:16,095 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:06:16,095 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:06:16,095 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 3
+2026-02-16 00:06:16,098 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:06:16,103 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:06:16,112 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_save_result0\test.bib: 1 条文献
+2026-02-16 00:06:16,112 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 1 条文献
+2026-02-16 00:06:16,112 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:06:16,113 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 1 → 1
+2026-02-16 00:06:16,118 - DeduplicatorEngine - INFO - [engine.py:334] - 已保存去重结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_save_result0\output.bib
+2026-02-16 00:06:16,124 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:06:16,137 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_get_report0\test.bib: 2 条文献
+2026-02-16 00:06:16,137 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:06:16,138 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:06:16,138 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:06:16,143 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:06:16,154 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_deduplicate_files_conveni0\test.bib: 2 条文献
+2026-02-16 00:06:16,154 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:06:16,155 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:06:16,155 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:06:16,156 - DeduplicatorEngine - INFO - [engine.py:334] - 已保存去重结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_deduplicate_files_conveni0\output.bib
+2026-02-16 00:06:16,268 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_load_bibtex0\test.bib
+2026-02-16 00:06:16,433 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:06:16,440 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_screen_batch0\test.bib
+2026-02-16 00:06:16,451 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:06:16,452 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:06:16,452 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 2 条结果
+2026-02-16 00:06:16,464 - DeduplicatorEngine - ERROR - [engine.py:243] - 解析 LLM 响应失败: Expecting value: line 1 column 1 (char 0)
+2026-02-16 00:06:16,473 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_export_results_csv0\test.bib
+2026-02-16 00:06:16,482 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:06:16,498 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_export_results_csv0\output.csv
+2026-02-16 00:06:16,505 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_export_results_excel0\test.bib
+2026-02-16 00:06:16,516 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:06:16,590 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_export_results_excel0\output.xlsx
+2026-02-16 00:06:16,598 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_screen_papers_convenience0\test.bib
+2026-02-16 00:06:16,609 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:06:16,609 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:06:16,610 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 0 条结果
+2026-02-16 00:06:16,612 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_screen_papers_convenience0\output.csv
+2026-02-16 00:06:16,620 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_load_csv0\test.csv
+2026-02-16 00:06:16,625 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:06:16,630 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_load_bibtex1\test.bib
+2026-02-16 00:06:16,642 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:06:16,648 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_get_basic_stats0\test.csv
+2026-02-16 00:06:16,649 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 3 条记录
+2026-02-16 00:06:16,661 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_get_year_distribution0\test.csv
+2026-02-16 00:06:16,663 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:06:16,668 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_get_type_distribution0\test.csv
+2026-02-16 00:06:16,670 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:06:16,675 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_get_top_items0\test.csv
+2026-02-16 00:06:16,676 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:06:16,682 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_get_top_items_invalid_col0\test.csv
+2026-02-16 00:06:16,683 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:06:16,688 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_filter_by_decision0\test.csv
+2026-02-16 00:06:16,689 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:06:16,696 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_filter_by_decision_no_col0\test.csv
+2026-02-16 00:06:16,698 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:06:16,702 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_analyze_file_csv0\test.csv
+2026-02-16 00:06:16,704 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:06:16,710 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-156\test_analyze_file_bibtex0\test.bib
+2026-02-16 00:06:16,725 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:20:52,418 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:20:52,432 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_load_bibtex_file0\test.bib: 2 条文献
+2026-02-16 00:20:52,432 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:20:52,438 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 2 个文件...
+2026-02-16 00:20:52,447 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_load_multiple_files0\test1.bib: 1 条文献
+2026-02-16 00:20:52,456 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_load_multiple_files0\test2.bib: 1 条文献
+2026-02-16 00:20:52,456 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:20:52,461 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:20:52,473 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_dedup_by_doi0\test.bib: 3 条文献
+2026-02-16 00:20:52,474 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:20:52,474 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:20:52,474 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 2
+2026-02-16 00:20:52,480 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:20:52,491 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_dedup_by_title0\test.bib: 3 条文献
+2026-02-16 00:20:52,491 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:20:52,492 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:20:52,492 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 3
+2026-02-16 00:20:52,495 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:20:52,500 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:20:52,509 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_save_result0\test.bib: 1 条文献
+2026-02-16 00:20:52,510 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 1 条文献
+2026-02-16 00:20:52,510 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:20:52,510 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 1 → 1
+2026-02-16 00:20:52,515 - DeduplicatorEngine - INFO - [engine.py:334] - 已保存去重结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_save_result0\output.bib
+2026-02-16 00:20:52,521 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:20:52,531 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_get_report0\test.bib: 2 条文献
+2026-02-16 00:20:52,532 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:20:52,532 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:20:52,532 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:20:52,537 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:20:52,548 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_deduplicate_files_conveni0\test.bib: 2 条文献
+2026-02-16 00:20:52,548 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:20:52,549 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:20:52,549 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:20:52,550 - DeduplicatorEngine - INFO - [engine.py:334] - 已保存去重结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_deduplicate_files_conveni0\output.bib
+2026-02-16 00:20:52,665 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_load_bibtex0\test.bib
+2026-02-16 00:20:52,834 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:20:52,842 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_screen_batch0\test.bib
+2026-02-16 00:20:52,853 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:20:52,853 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:20:52,854 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 2 条结果
+2026-02-16 00:20:52,866 - DeduplicatorEngine - ERROR - [engine.py:243] - 解析 LLM 响应失败: Expecting value: line 1 column 1 (char 0)
+2026-02-16 00:20:52,873 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_export_results_csv0\test.bib
+2026-02-16 00:20:52,883 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:20:52,899 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_export_results_csv0\output.csv
+2026-02-16 00:20:52,905 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_export_results_excel0\test.bib
+2026-02-16 00:20:52,915 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:20:52,989 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_export_results_excel0\output.xlsx
+2026-02-16 00:20:52,996 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_screen_papers_convenience0\test.bib
+2026-02-16 00:20:53,008 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:20:53,008 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:20:53,009 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 0 条结果
+2026-02-16 00:20:53,011 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_screen_papers_convenience0\output.csv
+2026-02-16 00:20:53,019 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_load_csv0\test.csv
+2026-02-16 00:20:53,024 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:20:53,030 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_load_bibtex1\test.bib
+2026-02-16 00:20:53,043 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:20:53,048 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_get_basic_stats0\test.csv
+2026-02-16 00:20:53,051 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 3 条记录
+2026-02-16 00:20:53,063 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_get_year_distribution0\test.csv
+2026-02-16 00:20:53,064 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:20:53,070 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_get_type_distribution0\test.csv
+2026-02-16 00:20:53,071 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:20:53,076 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_get_top_items0\test.csv
+2026-02-16 00:20:53,078 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:20:53,083 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_get_top_items_invalid_col0\test.csv
+2026-02-16 00:20:53,085 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:20:53,090 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_filter_by_decision0\test.csv
+2026-02-16 00:20:53,091 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:20:53,098 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_filter_by_decision_no_col0\test.csv
+2026-02-16 00:20:53,099 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:20:53,105 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_analyze_file_csv0\test.csv
+2026-02-16 00:20:53,106 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:20:53,113 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-157\test_analyze_file_bibtex0\test.bib
+2026-02-16 00:20:53,126 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:30:44,572 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:30:44,585 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_load_bibtex_file0\test.bib: 2 条文献
+2026-02-16 00:30:44,586 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:30:44,591 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 2 个文件...
+2026-02-16 00:30:44,600 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_load_multiple_files0\test1.bib: 1 条文献
+2026-02-16 00:30:44,610 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_load_multiple_files0\test2.bib: 1 条文献
+2026-02-16 00:30:44,610 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:30:44,615 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:30:44,628 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_dedup_by_doi0\test.bib: 3 条文献
+2026-02-16 00:30:44,628 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:30:44,628 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:30:44,629 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 2
+2026-02-16 00:30:44,635 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:30:44,647 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_dedup_by_title0\test.bib: 3 条文献
+2026-02-16 00:30:44,647 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 3 条文献
+2026-02-16 00:30:44,648 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:30:44,648 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 3 → 3
+2026-02-16 00:30:44,652 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:30:44,657 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:30:44,667 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_save_result0\test.bib: 1 条文献
+2026-02-16 00:30:44,668 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 1 条文献
+2026-02-16 00:30:44,668 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:30:44,668 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 1 → 1
+2026-02-16 00:30:44,673 - DeduplicatorEngine - INFO - [engine.py:334] - 已保存去重结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_save_result0\output.bib
+2026-02-16 00:30:44,679 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:30:44,837 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_get_report0\test.bib: 2 条文献
+2026-02-16 00:30:44,837 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:30:44,838 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:30:44,838 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:30:44,844 - DeduplicatorEngine - INFO - [engine.py:71] - 开始加载 1 个文件...
+2026-02-16 00:30:44,855 - DeduplicatorEngine - INFO - [engine.py:79] -   C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_deduplicate_files_conveni0\test.bib: 2 条文献
+2026-02-16 00:30:44,855 - DeduplicatorEngine - INFO - [engine.py:85] - 总共加载 2 条文献
+2026-02-16 00:30:44,855 - DeduplicatorEngine - INFO - [engine.py:186] - 开始去重...
+2026-02-16 00:30:44,856 - DeduplicatorEngine - INFO - [engine.py:209] - 去重完成: 2 → 1
+2026-02-16 00:30:44,857 - DeduplicatorEngine - INFO - [engine.py:334] - 已保存去重结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_deduplicate_files_conveni0\output.bib
+2026-02-16 00:30:44,864 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_load_bibtex0\test.bib
+2026-02-16 00:30:44,879 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:30:44,885 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_screen_batch0\test.bib
+2026-02-16 00:30:44,896 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:30:44,897 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:30:44,898 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 2 条结果
+2026-02-16 00:30:44,910 - DeduplicatorEngine - ERROR - [engine.py:243] - 解析 LLM 响应失败: Expecting value: line 1 column 1 (char 0)
+2026-02-16 00:30:44,917 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_export_results_csv0\test.bib
+2026-02-16 00:30:44,927 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:30:44,944 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_export_results_csv0\output.csv
+2026-02-16 00:30:44,949 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_export_results_excel0\test.bib
+2026-02-16 00:30:44,959 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 1 条文献
+2026-02-16 00:30:45,034 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_export_results_excel0\output.xlsx
+2026-02-16 00:30:45,041 - DeduplicatorEngine - INFO - [engine.py:65] - 加载文件: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_screen_papers_convenience0\test.bib
+2026-02-16 00:30:45,053 - DeduplicatorEngine - INFO - [engine.py:107] - 加载了 2 条文献
+2026-02-16 00:30:45,053 - DeduplicatorEngine - INFO - [engine.py:133] - 开始筛选 2 条文献...
+2026-02-16 00:30:45,054 - DeduplicatorEngine - INFO - [engine.py:182] - 筛选完成: 0 条结果
+2026-02-16 00:30:45,056 - DeduplicatorEngine - INFO - [engine.py:291] - 已导出结果到: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_screen_papers_convenience0\output.csv
+2026-02-16 00:30:45,063 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_load_csv0\test.csv
+2026-02-16 00:30:45,069 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:30:45,074 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_load_bibtex1\test.bib
+2026-02-16 00:30:45,087 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:30:45,092 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_get_basic_stats0\test.csv
+2026-02-16 00:30:45,094 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 3 条记录
+2026-02-16 00:30:45,106 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_get_year_distribution0\test.csv
+2026-02-16 00:30:45,108 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:30:45,113 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_get_type_distribution0\test.csv
+2026-02-16 00:30:45,115 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:30:45,120 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_get_top_items0\test.csv
+2026-02-16 00:30:45,121 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:30:45,126 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_get_top_items_invalid_col0\test.csv
+2026-02-16 00:30:45,127 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:30:45,133 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_filter_by_decision0\test.csv
+2026-02-16 00:30:45,134 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 4 条记录
+2026-02-16 00:30:45,141 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_filter_by_decision_no_col0\test.csv
+2026-02-16 00:30:45,143 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 1 条记录
+2026-02-16 00:30:45,148 - DeduplicatorEngine - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_analyze_file_csv0\test.csv
+2026-02-16 00:30:45,149 - DeduplicatorEngine - INFO - [stats.py:39] - 已加载 2 条记录
+2026-02-16 00:30:45,155 - DeduplicatorEngine - INFO - [stats.py:50] - 加载 BibTeX: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_analyze_file_bibtex0\test.bib
+2026-02-16 00:30:45,170 - DeduplicatorEngine - INFO - [stats.py:89] - 已加载 2 条文献
+2026-02-16 00:42:26,915 - BasicAnalyzer - INFO - [stats.py:35] - 加载数据: C:\Users\YnLo\AppData\Local\Temp\pytest-of-YnLo\pytest-158\test_full_workflow0\我的研究\data\processed\screened.csv
+2026-02-16 00:42:26,917 - BasicAnalyzer - INFO - [stats.py:39] - 已加载 1 条记录
